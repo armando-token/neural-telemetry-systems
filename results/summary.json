@@ -1,0 +1,1569 @@
+{
+  "before_vs_after": {
+    "N0": {
+      "c99_sink": {
+        "drop_rate_pct": 0.0,
+        "emitted_frames": 7200000,
+        "p999_us_mean": 728.4003333333334,
+        "p99_us_mean": 662.4644999999999,
+        "total_lost_frames": 0,
+        "wilson_95_ci_pct": [
+          0.0,
+          5.335356626581732e-05
+        ]
+      },
+      "python_stock": {
+        "drop_rate_pct": 21.928333333333335,
+        "emitted_frames": 7200000,
+        "p999_us_mean": 151300.77816226147,
+        "p99_us_mean": 89027.39204250024,
+        "total_lost_frames": 1578840,
+        "wilson_95_ci_pct": [
+          21.898125745742288,
+          21.958570875394926
+        ]
+      },
+      "python_tuned": {
+        "drop_rate_pct": 4.68125,
+        "emitted_frames": 7200000,
+        "p999_us_mean": 328350.93581600016,
+        "p99_us_mean": 313097.94258833333,
+        "total_lost_frames": 337050,
+        "wilson_95_ci_pct": [
+          4.665844661613168,
+          4.696703696725456
+        ]
+      }
+    },
+    "S1": {
+      "c99_sink": {
+        "drop_rate_pct": 0.0,
+        "emitted_frames": 7200000,
+        "p999_us_mean": 36141.13125,
+        "p99_us_mean": 33292.54091666667,
+        "total_lost_frames": 0,
+        "wilson_95_ci_pct": [
+          0.0,
+          5.335356626581732e-05
+        ]
+      },
+      "python_stock": {
+        "drop_rate_pct": 22.06138888888889,
+        "emitted_frames": 7200000,
+        "p999_us_mean": 107898.91624716739,
+        "p99_us_mean": 94403.13983916667,
+        "total_lost_frames": 1588420,
+        "wilson_95_ci_pct": [
+          22.031115520411507,
+          22.091692069857054
+        ]
+      },
+      "python_tuned": {
+        "drop_rate_pct": 4.089138888888889,
+        "emitted_frames": 7200000,
+        "p999_us_mean": 414507.5241207502,
+        "p99_us_mean": 396903.4017141667,
+        "total_lost_frames": 294418,
+        "wilson_95_ci_pct": [
+          4.074697926406477,
+          4.103628841534713
+        ]
+      }
+    },
+    "S2": {
+      "c99_sink": {
+        "drop_rate_pct": 0.0,
+        "emitted_frames": 7200000,
+        "p999_us_mean": 138626.16075,
+        "p99_us_mean": 78157.15191666667,
+        "total_lost_frames": 0,
+        "wilson_95_ci_pct": [
+          0.0,
+          5.335356626581732e-05
+        ]
+      },
+      "python_stock": {
+        "drop_rate_pct": 22.21801388888889,
+        "emitted_frames": 7200000,
+        "p999_us_mean": 151421.94526375248,
+        "p99_us_mean": 135583.62277083335,
+        "total_lost_frames": 1599697,
+        "wilson_95_ci_pct": [
+          22.18766366791384,
+          22.248393755224672
+        ]
+      },
+      "python_tuned": {
+        "drop_rate_pct": 3.6855694444444445,
+        "emitted_frames": 7200000,
+        "p999_us_mean": 536826.7927335835,
+        "p99_us_mean": 521033.8004583334,
+        "total_lost_frames": 265361,
+        "wilson_95_ci_pct": [
+          3.6718321911747056,
+          3.6993561185149773
+        ]
+      }
+    },
+    "S3": {
+      "c99_sink": {
+        "drop_rate_pct": 0.0,
+        "emitted_frames": 7200000,
+        "p999_us_mean": 595691.1058333333,
+        "p99_us_mean": 423929.55716666667,
+        "total_lost_frames": 0,
+        "wilson_95_ci_pct": [
+          0.0,
+          5.335356626581732e-05
+        ]
+      },
+      "python_stock": {
+        "drop_rate_pct": 22.087944444444446,
+        "emitted_frames": 7200000,
+        "p999_us_mean": 626851.4648655973,
+        "p99_us_mean": 473399.0235483364,
+        "total_lost_frames": 1590332,
+        "wilson_95_ci_pct": [
+          22.057658001629,
+          22.118260671413996
+        ]
+      },
+      "python_tuned": {
+        "drop_rate_pct": 4.808388888888889,
+        "emitted_frames": 7200000,
+        "p999_us_mean": 736280.0714447624,
+        "p99_us_mean": 651329.9254016672,
+        "total_lost_frames": 346204,
+        "wilson_95_ci_pct": [
+          4.792785792862526,
+          4.824040207587613
+        ]
+      }
+    }
+  },
+  "conserved_cells": 152,
+  "corrupted_payload_frames_total": 0,
+  "freeze_manifest": {
+    "config_path": "configs/matrix_eval.toml",
+    "config_sha256": "36ca4e06e5c27af7e2e972619c7fb7f3d3f1051da706aed081dfc3fee87659f2",
+    "created_at_utc": "2026-12-21T04:23:56.232487+00:00",
+    "native_binaries": {
+      "impair_proxy": "a089eeda11f023b041d124bf5d424421788c0f86eff12f8e292545bd8075ec8e",
+      "synapse_emu": "9cb70eddbe3b17a256546a459af962cc1c68113363f9173ef33239aa7bba0217",
+      "synapse_sink": "47ef508eed25b8d3adecdb91c522e9668ab3c090e1848ce8ce082bf8563c13e2"
+    },
+    "python_version": "3.13.18",
+    "repo_heads": {
+      "synapse-python": "b28e35b87fad307b8f733b5a6e849c1bdbe51626",
+      "synapse-rust": "217196e500c0cdb2b002621d52eb8a0a49fe9a0b",
+      "synapse-telemetry-bench": "a137b2d499f6f1c09868e85034ef9f8dbf952d91"
+    },
+    "schema_version": "1.0",
+    "sysctl_snapshot": {
+      "net.core.rmem_max": 212992,
+      "net.core.wmem_max": 212992
+    }
+  },
+  "generated_at_utc": "2026-12-21T05:33:21.986816+00:00",
+  "netem_backends": {
+    "impair_proxy": 116,
+    "netns_direct": 36
+  },
+  "ok_cells": 152,
+  "tcp_groups": [
+    {
+      "achieved_fps_mean": 29999.577333333335,
+      "channels": 32,
+      "client_profile": "c99_sink",
+      "drop_rate_pct": 0.0,
+      "emitted_frames": 1800000,
+      "hdf5_persisted_frames": 1800000,
+      "max_us_max": 1545.188,
+      "p50_us_mean": 498.7036666666666,
+      "p95_us_mean": 624.5,
+      "p999_us_mean": 712.3556666666667,
+      "p99_us_boot_ci": [
+        656.559,
+        663.304
+      ],
+      "p99_us_mean": 659.8813333333334,
+      "runs": 3,
+      "scenario": "N0",
+      "total_lost_frames": 0,
+      "unclosed_tail_drops": 0,
+      "unexplained_frames_sum": 0,
+      "wilson_95_ci_pct": [
+        0.0,
+        0.00021341392347145208
+      ],
+      "writer_queue_overflow_drops": 0,
+      "zmq_or_network_silent_drops": 0
+    },
+    {
+      "achieved_fps_mean": 29999.52966666667,
+      "channels": 128,
+      "client_profile": "c99_sink",
+      "drop_rate_pct": 0.0,
+      "emitted_frames": 1800000,
+      "hdf5_persisted_frames": 1800000,
+      "max_us_max": 755380.867,
+      "p50_us_mean": 505.83933333333334,
+      "p95_us_mean": 653.442,
+      "p999_us_mean": 756.0443333333334,
+      "p99_us_boot_ci": [
+        681.122,
+        715.9900000000001
+      ],
+      "p99_us_mean": 695.6236666666667,
+      "runs": 3,
+      "scenario": "N0",
+      "total_lost_frames": 0,
+      "unclosed_tail_drops": 0,
+      "unexplained_frames_sum": 0,
+      "wilson_95_ci_pct": [
+        0.0,
+        0.00021341392347145208
+      ],
+      "writer_queue_overflow_drops": 0,
+      "zmq_or_network_silent_drops": 0
+    },
+    {
+      "achieved_fps_mean": 29999.357,
+      "channels": 256,
+      "client_profile": "c99_sink",
+      "drop_rate_pct": 0.0,
+      "emitted_frames": 1800000,
+      "hdf5_persisted_frames": 1800000,
+      "max_us_max": 1177.159,
+      "p50_us_mean": 458.32,
+      "p95_us_mean": 649.0633333333334,
+      "p999_us_mean": 753.0036666666666,
+      "p99_us_boot_ci": [
+        688.851,
+        708.795
+      ],
+      "p99_us_mean": 697.5803333333333,
+      "runs": 3,
+      "scenario": "N0",
+      "total_lost_frames": 0,
+      "unclosed_tail_drops": 0,
+      "unexplained_frames_sum": 0,
+      "wilson_95_ci_pct": [
+        0.0,
+        0.00021341392347145208
+      ],
+      "writer_queue_overflow_drops": 0,
+      "zmq_or_network_silent_drops": 0
+    },
+    {
+      "achieved_fps_mean": 29999.364666666665,
+      "channels": 512,
+      "client_profile": "c99_sink",
+      "drop_rate_pct": 0.0,
+      "emitted_frames": 1800000,
+      "hdf5_persisted_frames": 1800000,
+      "max_us_max": 2558.07,
+      "p50_us_mean": 367.74066666666664,
+      "p95_us_mean": 532.7779999999999,
+      "p999_us_mean": 692.1976666666666,
+      "p99_us_boot_ci": [
+        575.998,
+        624.299
+      ],
+      "p99_us_mean": 596.7726666666666,
+      "runs": 3,
+      "scenario": "N0",
+      "total_lost_frames": 0,
+      "unclosed_tail_drops": 0,
+      "unexplained_frames_sum": 0,
+      "wilson_95_ci_pct": [
+        0.0,
+        0.00021341392347145208
+      ],
+      "writer_queue_overflow_drops": 0,
+      "zmq_or_network_silent_drops": 0
+    },
+    {
+      "achieved_fps_mean": 29999.827333333335,
+      "channels": 32,
+      "client_profile": "python_stock",
+      "drop_rate_pct": 0.0,
+      "emitted_frames": 1800000,
+      "hdf5_persisted_frames": 1800000,
+      "max_us_max": 34674.538,
+      "p50_us_mean": 218.45966666666666,
+      "p95_us_mean": 1608.4436499999968,
+      "p999_us_mean": 16713.02036269751,
+      "p99_us_boot_ci": [
+        3145.863220000001,
+        3514.2716000000055
+      ],
+      "p99_us_mean": 3282.4252300000026,
+      "runs": 3,
+      "scenario": "N0",
+      "total_lost_frames": 0,
+      "unclosed_tail_drops": 0,
+      "unexplained_frames_sum": 0,
+      "wilson_95_ci_pct": [
+        0.0,
+        0.00021341392347145208
+      ],
+      "writer_queue_overflow_drops": 0,
+      "zmq_or_network_silent_drops": 0
+    },
+    {
+      "achieved_fps_mean": 29999.804,
+      "channels": 128,
+      "client_profile": "python_stock",
+      "drop_rate_pct": 0.0,
+      "emitted_frames": 1800000,
+      "hdf5_persisted_frames": 1800000,
+      "max_us_max": 43568.524,
+      "p50_us_mean": 258.8448333333334,
+      "p95_us_mean": 10190.24426666666,
+      "p999_us_mean": 33781.74503134518,
+      "p99_us_boot_ci": [
+        12576.481680000006,
+        15448.580620000002
+      ],
+      "p99_us_mean": 13728.858853333337,
+      "runs": 3,
+      "scenario": "N0",
+      "total_lost_frames": 0,
+      "unclosed_tail_drops": 0,
+      "unexplained_frames_sum": 0,
+      "wilson_95_ci_pct": [
+        0.0,
+        0.00021341392347145208
+      ],
+      "writer_queue_overflow_drops": 0,
+      "zmq_or_network_silent_drops": 0
+    },
+    {
+      "achieved_fps_mean": 29999.75933333333,
+      "channels": 256,
+      "client_profile": "python_stock",
+      "drop_rate_pct": 27.405,
+      "emitted_frames": 1800000,
+      "hdf5_persisted_frames": 1306710,
+      "max_us_max": 148865.424,
+      "p50_us_mean": 11425.272333333334,
+      "p95_us_mean": 82491.83881666666,
+      "p999_us_mean": 119392.70944233342,
+      "p99_us_boot_ci": [
+        87772.85148999999,
+        110150.78149000001
+      ],
+      "p99_us_mean": 99440.57530333335,
+      "runs": 3,
+      "scenario": "N0",
+      "total_lost_frames": 493290,
+      "unclosed_tail_drops": 0,
+      "unexplained_frames_sum": 0,
+      "wilson_95_ci_pct": [
+        27.339888419474917,
+        27.470208022277102
+      ],
+      "writer_queue_overflow_drops": 493290,
+      "zmq_or_network_silent_drops": 0
+    },
+    {
+      "achieved_fps_mean": 29999.701,
+      "channels": 512,
+      "client_profile": "python_stock",
+      "drop_rate_pct": 60.30833333333333,
+      "emitted_frames": 1800000,
+      "hdf5_persisted_frames": 714450,
+      "max_us_max": 916485.446,
+      "p50_us_mean": 17168.809333333335,
+      "p95_us_mean": 156415.6746999999,
+      "p999_us_mean": 435315.6378126698,
+      "p99_us_boot_ci": [
+        161365.99301000003,
+        360432.0444200029
+      ],
+      "p99_us_mean": 239657.70878333432,
+      "runs": 3,
+      "scenario": "N0",
+      "total_lost_frames": 1085550,
+      "unclosed_tail_drops": 0,
+      "unexplained_frames_sum": 0,
+      "wilson_95_ci_pct": [
+        60.23683706420473,
+        60.37978560362471
+      ],
+      "writer_queue_overflow_drops": 1085550,
+      "zmq_or_network_silent_drops": 0
+    },
+    {
+      "achieved_fps_mean": 29999.785000000003,
+      "channels": 32,
+      "client_profile": "python_tuned",
+      "drop_rate_pct": 0.0,
+      "emitted_frames": 1800000,
+      "hdf5_persisted_frames": 1800000,
+      "max_us_max": 771806.007,
+      "p50_us_mean": 331.48066666666665,
+      "p95_us_mean": 12238.893416666651,
+      "p999_us_mean": 76239.26362000009,
+      "p99_us_boot_ci": [
+        14077.751410000003,
+        152894.24385
+      ],
+      "p99_us_mean": 60543.47186666667,
+      "runs": 3,
+      "scenario": "N0",
+      "total_lost_frames": 0,
+      "unclosed_tail_drops": 0,
+      "unexplained_frames_sum": 0,
+      "wilson_95_ci_pct": [
+        0.0,
+        0.00021341392347145208
+      ],
+      "writer_queue_overflow_drops": 0,
+      "zmq_or_network_silent_drops": 0
+    },
+    {
+      "achieved_fps_mean": 29999.701666666664,
+      "channels": 128,
+      "client_profile": "python_tuned",
+      "drop_rate_pct": 0.0,
+      "emitted_frames": 1800000,
+      "hdf5_persisted_frames": 1800000,
+      "max_us_max": 55766.061,
+      "p50_us_mean": 265.68283333333335,
+      "p95_us_mean": 19015.51935,
+      "p999_us_mean": 32239.993474666757,
+      "p99_us_boot_ci": [
+        23561.924960000015,
+        23779.73109
+      ],
+      "p99_us_mean": 23640.07362,
+      "runs": 3,
+      "scenario": "N0",
+      "total_lost_frames": 0,
+      "unclosed_tail_drops": 0,
+      "unexplained_frames_sum": 0,
+      "wilson_95_ci_pct": [
+        0.0,
+        0.00021341392347145208
+      ],
+      "writer_queue_overflow_drops": 0,
+      "zmq_or_network_silent_drops": 0
+    },
+    {
+      "achieved_fps_mean": 29999.753,
+      "channels": 256,
+      "client_profile": "python_tuned",
+      "drop_rate_pct": 0.0,
+      "emitted_frames": 1800000,
+      "hdf5_persisted_frames": 1800000,
+      "max_us_max": 63174.145,
+      "p50_us_mean": 6213.438333333333,
+      "p95_us_mean": 28750.128916666657,
+      "p999_us_mean": 42763.70394633347,
+      "p99_us_boot_ci": [
+        33551.54982,
+        37369.17658000001
+      ],
+      "p99_us_mean": 35191.67805333334,
+      "runs": 3,
+      "scenario": "N0",
+      "total_lost_frames": 0,
+      "unclosed_tail_drops": 0,
+      "unexplained_frames_sum": 0,
+      "wilson_95_ci_pct": [
+        0.0,
+        0.00021341392347145208
+      ],
+      "writer_queue_overflow_drops": 0,
+      "zmq_or_network_silent_drops": 0
+    },
+    {
+      "achieved_fps_mean": 29999.694333333333,
+      "channels": 512,
+      "client_profile": "python_tuned",
+      "drop_rate_pct": 18.725,
+      "emitted_frames": 1800000,
+      "hdf5_persisted_frames": 1462950,
+      "max_us_max": 1359181.999,
+      "p50_us_mean": 324230.24549999996,
+      "p95_us_mean": 1083558.1814166666,
+      "p999_us_mean": 1162160.7822230004,
+      "p99_us_boot_ci": [
+        1025668.33438,
+        1319270.17986
+      ],
+      "p99_us_mean": 1133016.5468133334,
+      "runs": 3,
+      "scenario": "N0",
+      "total_lost_frames": 337050,
+      "unclosed_tail_drops": 0,
+      "unexplained_frames_sum": 0,
+      "wilson_95_ci_pct": [
+        18.66807642787858,
+        18.782057062530555
+      ],
+      "writer_queue_overflow_drops": 337050,
+      "zmq_or_network_silent_drops": 0
+    },
+    {
+      "achieved_fps_mean": 29999.618,
+      "channels": 32,
+      "client_profile": "c99_sink",
+      "drop_rate_pct": 0.0,
+      "emitted_frames": 1800000,
+      "hdf5_persisted_frames": 1800000,
+      "max_us_max": 36965.661,
+      "p50_us_mean": 7519.18,
+      "p95_us_mean": 22156.156,
+      "p999_us_mean": 33379.693666666666,
+      "p99_us_boot_ci": [
+        29937.145,
+        30077.308
+      ],
+      "p99_us_mean": 29995.74266666667,
+      "runs": 3,
+      "scenario": "S1",
+      "total_lost_frames": 0,
+      "unclosed_tail_drops": 0,
+      "unexplained_frames_sum": 0,
+      "wilson_95_ci_pct": [
+        0.0,
+        0.00021341392347145208
+      ],
+      "writer_queue_overflow_drops": 0,
+      "zmq_or_network_silent_drops": 0
+    },
+    {
+      "achieved_fps_mean": 29999.389666666666,
+      "channels": 128,
+      "client_profile": "c99_sink",
+      "drop_rate_pct": 0.0,
+      "emitted_frames": 1800000,
+      "hdf5_persisted_frames": 1800000,
+      "max_us_max": 783253.681,
+      "p50_us_mean": 8042.464333333333,
+      "p95_us_mean": 28051.28833333333,
+      "p999_us_mean": 42282.997,
+      "p99_us_boot_ci": [
+        31076.568,
+        56189.339
+      ],
+      "p99_us_mean": 39490.899333333335,
+      "runs": 3,
+      "scenario": "S1",
+      "total_lost_frames": 0,
+      "unclosed_tail_drops": 0,
+      "unexplained_frames_sum": 0,
+      "wilson_95_ci_pct": [
+        0.0,
+        0.00021341392347145208
+      ],
+      "writer_queue_overflow_drops": 0,
+      "zmq_or_network_silent_drops": 0
+    },
+    {
+      "achieved_fps_mean": 29999.412666666667,
+      "channels": 256,
+      "client_profile": "c99_sink",
+      "drop_rate_pct": 0.0,
+      "emitted_frames": 1800000,
+      "hdf5_persisted_frames": 1800000,
+      "max_us_max": 37956.403,
+      "p50_us_mean": 8393.454666666667,
+      "p95_us_mean": 27168.274333333335,
+      "p999_us_mean": 34208.028333333335,
+      "p99_us_boot_ci": [
+        31144.256000000005,
+        31435.42
+      ],
+      "p99_us_mean": 31271.306666666667,
+      "runs": 3,
+      "scenario": "S1",
+      "total_lost_frames": 0,
+      "unclosed_tail_drops": 0,
+      "unexplained_frames_sum": 0,
+      "wilson_95_ci_pct": [
+        0.0,
+        0.00021341392347145208
+      ],
+      "writer_queue_overflow_drops": 0,
+      "zmq_or_network_silent_drops": 0
+    },
+    {
+      "achieved_fps_mean": 29999.215666666667,
+      "channels": 512,
+      "client_profile": "c99_sink",
+      "drop_rate_pct": 0.0,
+      "emitted_frames": 1800000,
+      "hdf5_persisted_frames": 1800000,
+      "max_us_max": 39284.255,
+      "p50_us_mean": 11403.906,
+      "p95_us_mean": 29806.829999999998,
+      "p999_us_mean": 34693.806000000004,
+      "p99_us_boot_ci": [
+        32320.768,
+        32542.401
+      ],
+      "p99_us_mean": 32412.215,
+      "runs": 3,
+      "scenario": "S1",
+      "total_lost_frames": 0,
+      "unclosed_tail_drops": 0,
+      "unexplained_frames_sum": 0,
+      "wilson_95_ci_pct": [
+        0.0,
+        0.00021341392347145208
+      ],
+      "writer_queue_overflow_drops": 0,
+      "zmq_or_network_silent_drops": 0
+    },
+    {
+      "achieved_fps_mean": 29999.85933333333,
+      "channels": 32,
+      "client_profile": "python_stock",
+      "drop_rate_pct": 0.0,
+      "emitted_frames": 1800000,
+      "hdf5_persisted_frames": 1800000,
+      "max_us_max": 41700.993,
+      "p50_us_mean": 7273.825333333334,
+      "p95_us_mean": 21789.783366666667,
+      "p999_us_mean": 33839.16308300266,
+      "p99_us_boot_ci": [
+        29487.83421,
+        29546.688940000004
+      ],
+      "p99_us_mean": 29518.36283,
+      "runs": 3,
+      "scenario": "S1",
+      "total_lost_frames": 0,
+      "unclosed_tail_drops": 0,
+      "unexplained_frames_sum": 0,
+      "wilson_95_ci_pct": [
+        0.0,
+        0.00021341392347145208
+      ],
+      "writer_queue_overflow_drops": 0,
+      "zmq_or_network_silent_drops": 0
+    },
+    {
+      "achieved_fps_mean": 29999.798666666666,
+      "channels": 128,
+      "client_profile": "python_stock",
+      "drop_rate_pct": 0.0,
+      "emitted_frames": 1800000,
+      "hdf5_persisted_frames": 1800000,
+      "max_us_max": 52968.907,
+      "p50_us_mean": 9339.1755,
+      "p95_us_mean": 28226.300099999982,
+      "p999_us_mean": 42958.21200566671,
+      "p99_us_boot_ci": [
+        32860.16548000001,
+        35084.02949
+      ],
+      "p99_us_mean": 34273.52519666667,
+      "runs": 3,
+      "scenario": "S1",
+      "total_lost_frames": 0,
+      "unclosed_tail_drops": 0,
+      "unexplained_frames_sum": 0,
+      "wilson_95_ci_pct": [
+        0.0,
+        0.00021341392347145208
+      ],
+      "writer_queue_overflow_drops": 0,
+      "zmq_or_network_silent_drops": 0
+    },
+    {
+      "achieved_fps_mean": 29999.763666666666,
+      "channels": 256,
+      "client_profile": "python_stock",
+      "drop_rate_pct": 28.18638888888889,
+      "emitted_frames": 1800000,
+      "hdf5_persisted_frames": 1292645,
+      "max_us_max": 159888.684,
+      "p50_us_mean": 26724.3765,
+      "p95_us_mean": 98259.99759999994,
+      "p999_us_mean": 141053.35427866675,
+      "p99_us_boot_ci": [
+        107893.11797000002,
+        137884.25754000005
+      ],
+      "p99_us_mean": 121595.41194333335,
+      "runs": 3,
+      "scenario": "S1",
+      "total_lost_frames": 507355,
+      "unclosed_tail_drops": 0,
+      "unexplained_frames_sum": 0,
+      "wilson_95_ci_pct": [
+        28.12070983806209,
+        28.252161046282335
+      ],
+      "writer_queue_overflow_drops": 507355,
+      "zmq_or_network_silent_drops": 0
+    },
+    {
+      "achieved_fps_mean": 29999.703666666668,
+      "channels": 512,
+      "client_profile": "python_stock",
+      "drop_rate_pct": 60.05916666666667,
+      "emitted_frames": 1800000,
+      "hdf5_persisted_frames": 718935,
+      "max_us_max": 242483.933,
+      "p50_us_mean": 31944.478333333333,
+      "p95_us_mean": 162735.15328333326,
+      "p999_us_mean": 213744.93562133345,
+      "p99_us_boot_ci": [
+        183854.40796999997,
+        201691.36901000002
+      ],
+      "p99_us_mean": 192225.25938666667,
+      "runs": 3,
+      "scenario": "S1",
+      "total_lost_frames": 1081065,
+      "unclosed_tail_drops": 0,
+      "unexplained_frames_sum": 0,
+      "wilson_95_ci_pct": [
+        59.98759520420979,
+        60.13069519379904
+      ],
+      "writer_queue_overflow_drops": 1081065,
+      "zmq_or_network_silent_drops": 0
+    },
+    {
+      "achieved_fps_mean": 29999.709333333332,
+      "channels": 32,
+      "client_profile": "python_tuned",
+      "drop_rate_pct": 0.0,
+      "emitted_frames": 1800000,
+      "hdf5_persisted_frames": 1800000,
+      "max_us_max": 756922.538,
+      "p50_us_mean": 8772.2365,
+      "p95_us_mean": 33928.27856666664,
+      "p999_us_mean": 95438.64271466674,
+      "p99_us_boot_ci": [
+        40967.792510000014,
+        149021.37141
+      ],
+      "p99_us_mean": 77511.88854333335,
+      "runs": 3,
+      "scenario": "S1",
+      "total_lost_frames": 0,
+      "unclosed_tail_drops": 0,
+      "unexplained_frames_sum": 0,
+      "wilson_95_ci_pct": [
+        0.0,
+        0.00021341392347145208
+      ],
+      "writer_queue_overflow_drops": 0,
+      "zmq_or_network_silent_drops": 0
+    },
+    {
+      "achieved_fps_mean": 29999.769333333334,
+      "channels": 128,
+      "client_profile": "python_tuned",
+      "drop_rate_pct": 0.0,
+      "emitted_frames": 1800000,
+      "hdf5_persisted_frames": 1800000,
+      "max_us_max": 74295.071,
+      "p50_us_mean": 12895.530666666667,
+      "p95_us_mean": 37504.580016666645,
+      "p999_us_mean": 64606.39818633385,
+      "p99_us_boot_ci": [
+        48915.23424,
+        55234.711619999995
+      ],
+      "p99_us_mean": 52622.105650000005,
+      "runs": 3,
+      "scenario": "S1",
+      "total_lost_frames": 0,
+      "unclosed_tail_drops": 0,
+      "unexplained_frames_sum": 0,
+      "wilson_95_ci_pct": [
+        0.0,
+        0.00021341392347145208
+      ],
+      "writer_queue_overflow_drops": 0,
+      "zmq_or_network_silent_drops": 0
+    },
+    {
+      "achieved_fps_mean": 29999.563,
+      "channels": 256,
+      "client_profile": "python_tuned",
+      "drop_rate_pct": 0.0,
+      "emitted_frames": 1800000,
+      "hdf5_persisted_frames": 1800000,
+      "max_us_max": 93585.158,
+      "p50_us_mean": 18441.4245,
+      "p95_us_mean": 38082.61634999999,
+      "p999_us_mean": 63415.15786766674,
+      "p99_us_boot_ci": [
+        42403.4884,
+        56189.896210000006
+      ],
+      "p99_us_mean": 48232.95383000001,
+      "runs": 3,
+      "scenario": "S1",
+      "total_lost_frames": 0,
+      "unclosed_tail_drops": 0,
+      "unexplained_frames_sum": 0,
+      "wilson_95_ci_pct": [
+        0.0,
+        0.00021341392347145208
+      ],
+      "writer_queue_overflow_drops": 0,
+      "zmq_or_network_silent_drops": 0
+    },
+    {
+      "achieved_fps_mean": 29999.652666666665,
+      "channels": 512,
+      "client_profile": "python_tuned",
+      "drop_rate_pct": 16.356555555555556,
+      "emitted_frames": 1800000,
+      "hdf5_persisted_frames": 1505582,
+      "max_us_max": 2053909.054,
+      "p50_us_mean": 898191.8141666666,
+      "p95_us_mean": 1366019.9694333333,
+      "p999_us_mean": 1434569.8977143336,
+      "p99_us_boot_ci": [
+        758264.03558,
+        2025922.95441
+      ],
+      "p99_us_mean": 1409246.6588333333,
+      "runs": 3,
+      "scenario": "S1",
+      "total_lost_frames": 294418,
+      "unclosed_tail_drops": 0,
+      "unexplained_frames_sum": 0,
+      "wilson_95_ci_pct": [
+        16.302592544022833,
+        16.41066216667784
+      ],
+      "writer_queue_overflow_drops": 294418,
+      "zmq_or_network_silent_drops": 0
+    },
+    {
+      "achieved_fps_mean": 29999.667333333335,
+      "channels": 32,
+      "client_profile": "c99_sink",
+      "drop_rate_pct": 0.0,
+      "emitted_frames": 1800000,
+      "hdf5_persisted_frames": 1800000,
+      "max_us_max": 85030.71,
+      "p50_us_mean": 30386.763000000003,
+      "p95_us_mean": 63485.56233333333,
+      "p999_us_mean": 78484.70999999999,
+      "p99_us_boot_ci": [
+        70573.503,
+        71293.66
+      ],
+      "p99_us_mean": 71014.141,
+      "runs": 3,
+      "scenario": "S2",
+      "total_lost_frames": 0,
+      "unclosed_tail_drops": 0,
+      "unexplained_frames_sum": 0,
+      "wilson_95_ci_pct": [
+        0.0,
+        0.00021341392347145208
+      ],
+      "writer_queue_overflow_drops": 0,
+      "zmq_or_network_silent_drops": 0
+    },
+    {
+      "achieved_fps_mean": 29999.645,
+      "channels": 128,
+      "client_profile": "c99_sink",
+      "drop_rate_pct": 0.0,
+      "emitted_frames": 1800000,
+      "hdf5_persisted_frames": 1800000,
+      "max_us_max": 779934.329,
+      "p50_us_mean": 42619.926,
+      "p95_us_mean": 68886.29566666666,
+      "p999_us_mean": 306235.14533333335,
+      "p99_us_boot_ci": [
+        73211.173,
+        120600.79600000002
+      ],
+      "p99_us_mean": 89014.67466666666,
+      "runs": 3,
+      "scenario": "S2",
+      "total_lost_frames": 0,
+      "unclosed_tail_drops": 0,
+      "unexplained_frames_sum": 0,
+      "wilson_95_ci_pct": [
+        0.0,
+        0.00021341392347145208
+      ],
+      "writer_queue_overflow_drops": 0,
+      "zmq_or_network_silent_drops": 0
+    },
+    {
+      "achieved_fps_mean": 29999.274999999998,
+      "channels": 256,
+      "client_profile": "c99_sink",
+      "drop_rate_pct": 0.0,
+      "emitted_frames": 1800000,
+      "hdf5_persisted_frames": 1800000,
+      "max_us_max": 86839.346,
+      "p50_us_mean": 44001.583666666666,
+      "p95_us_mean": 67549.19333333331,
+      "p999_us_mean": 80284.819,
+      "p99_us_boot_ci": [
+        73333.716,
+        74736.001
+      ],
+      "p99_us_mean": 73956.51866666666,
+      "runs": 3,
+      "scenario": "S2",
+      "total_lost_frames": 0,
+      "unclosed_tail_drops": 0,
+      "unexplained_frames_sum": 0,
+      "wilson_95_ci_pct": [
+        0.0,
+        0.00021341392347145208
+      ],
+      "writer_queue_overflow_drops": 0,
+      "zmq_or_network_silent_drops": 0
+    },
+    {
+      "achieved_fps_mean": 29999.347333333335,
+      "channels": 512,
+      "client_profile": "c99_sink",
+      "drop_rate_pct": 0.0,
+      "emitted_frames": 1800000,
+      "hdf5_persisted_frames": 1800000,
+      "max_us_max": 104726.806,
+      "p50_us_mean": 57015.899333333335,
+      "p95_us_mean": 72088.59633333333,
+      "p999_us_mean": 89499.96866666667,
+      "p99_us_boot_ci": [
+        77096.83,
+        81257.034
+      ],
+      "p99_us_mean": 78643.27333333333,
+      "runs": 3,
+      "scenario": "S2",
+      "total_lost_frames": 0,
+      "unclosed_tail_drops": 0,
+      "unexplained_frames_sum": 0,
+      "wilson_95_ci_pct": [
+        0.0,
+        0.00021341392347145208
+      ],
+      "writer_queue_overflow_drops": 0,
+      "zmq_or_network_silent_drops": 0
+    },
+    {
+      "achieved_fps_mean": 29999.83033333333,
+      "channels": 32,
+      "client_profile": "python_stock",
+      "drop_rate_pct": 0.0,
+      "emitted_frames": 1800000,
+      "hdf5_persisted_frames": 1800000,
+      "max_us_max": 84494.368,
+      "p50_us_mean": 31497.04133333333,
+      "p95_us_mean": 63090.077966666664,
+      "p999_us_mean": 78117.73580733384,
+      "p99_us_boot_ci": [
+        70383.31100999999,
+        70698.84575000002
+      ],
+      "p99_us_mean": 70544.96131333335,
+      "runs": 3,
+      "scenario": "S2",
+      "total_lost_frames": 0,
+      "unclosed_tail_drops": 0,
+      "unexplained_frames_sum": 0,
+      "wilson_95_ci_pct": [
+        0.0,
+        0.00021341392347145208
+      ],
+      "writer_queue_overflow_drops": 0,
+      "zmq_or_network_silent_drops": 0
+    },
+    {
+      "achieved_fps_mean": 29999.806666666667,
+      "channels": 128,
+      "client_profile": "python_stock",
+      "drop_rate_pct": 0.0,
+      "emitted_frames": 1800000,
+      "hdf5_persisted_frames": 1800000,
+      "max_us_max": 104581.19,
+      "p50_us_mean": 47316.6035,
+      "p95_us_mean": 69038.31253333332,
+      "p999_us_mean": 87356.7489416758,
+      "p99_us_boot_ci": [
+        75396.48757000001,
+        76466.22076
+      ],
+      "p99_us_mean": 76083.83480333335,
+      "runs": 3,
+      "scenario": "S2",
+      "total_lost_frames": 0,
+      "unclosed_tail_drops": 0,
+      "unexplained_frames_sum": 0,
+      "wilson_95_ci_pct": [
+        0.0,
+        0.00021341392347145208
+      ],
+      "writer_queue_overflow_drops": 0,
+      "zmq_or_network_silent_drops": 0
+    },
+    {
+      "achieved_fps_mean": 29999.753666666667,
+      "channels": 256,
+      "client_profile": "python_stock",
+      "drop_rate_pct": 28.884444444444444,
+      "emitted_frames": 1800000,
+      "hdf5_persisted_frames": 1280080,
+      "max_us_max": 208862.554,
+      "p50_us_mean": 64795.67083333334,
+      "p95_us_mean": 141334.6007333333,
+      "p999_us_mean": 180331.74388766676,
+      "p99_us_boot_ci": [
+        151246.96247,
+        178116.99161
+      ],
+      "p99_us_mean": 162388.56081333334,
+      "runs": 3,
+      "scenario": "S2",
+      "total_lost_frames": 519920,
+      "unclosed_tail_drops": 0,
+      "unexplained_frames_sum": 0,
+      "wilson_95_ci_pct": [
+        28.81827917246835,
+        28.95069984349169
+      ],
+      "writer_queue_overflow_drops": 519920,
+      "zmq_or_network_silent_drops": 0
+    },
+    {
+      "achieved_fps_mean": 29999.714999999997,
+      "channels": 512,
+      "client_profile": "python_stock",
+      "drop_rate_pct": 59.987611111111114,
+      "emitted_frames": 1800000,
+      "hdf5_persisted_frames": 720223,
+      "max_us_max": 304241.237,
+      "p50_us_mean": 72403.45633333334,
+      "p95_us_mean": 197268.9480833332,
+      "p999_us_mean": 259881.55241833362,
+      "p99_us_boot_ci": [
+        221489.99553000004,
+        254814.49544000006
+      ],
+      "p99_us_mean": 233317.13415333338,
+      "runs": 3,
+      "scenario": "S2",
+      "total_lost_frames": 1079777,
+      "unclosed_tail_drops": 0,
+      "unexplained_frames_sum": 0,
+      "wilson_95_ci_pct": [
+        59.91601841163662,
+        60.05916118068014
+      ],
+      "writer_queue_overflow_drops": 1079777,
+      "zmq_or_network_silent_drops": 0
+    },
+    {
+      "achieved_fps_mean": 29999.718666666668,
+      "channels": 32,
+      "client_profile": "python_tuned",
+      "drop_rate_pct": 0.0,
+      "emitted_frames": 1800000,
+      "hdf5_persisted_frames": 1800000,
+      "max_us_max": 107019.206,
+      "p50_us_mean": 38707.017499999994,
+      "p95_us_mean": 68433.56904999999,
+      "p999_us_mean": 94076.27205066681,
+      "p99_us_boot_ci": [
+        78452.71233000001,
+        83052.15042000002
+      ],
+      "p99_us_mean": 80760.97359333334,
+      "runs": 3,
+      "scenario": "S2",
+      "total_lost_frames": 0,
+      "unclosed_tail_drops": 0,
+      "unexplained_frames_sum": 0,
+      "wilson_95_ci_pct": [
+        0.0,
+        0.00021341392347145208
+      ],
+      "writer_queue_overflow_drops": 0,
+      "zmq_or_network_silent_drops": 0
+    },
+    {
+      "achieved_fps_mean": 29999.635,
+      "channels": 128,
+      "client_profile": "python_tuned",
+      "drop_rate_pct": 0.0,
+      "emitted_frames": 1800000,
+      "hdf5_persisted_frames": 1800000,
+      "max_us_max": 132076.392,
+      "p50_us_mean": 48747.888,
+      "p95_us_mean": 77986.06899999997,
+      "p999_us_mean": 117920.98965666672,
+      "p99_us_boot_ci": [
+        95588.88810000003,
+        101647.44388000002
+      ],
+      "p99_us_mean": 98749.80450333336,
+      "runs": 3,
+      "scenario": "S2",
+      "total_lost_frames": 0,
+      "unclosed_tail_drops": 0,
+      "unexplained_frames_sum": 0,
+      "wilson_95_ci_pct": [
+        0.0,
+        0.00021341392347145208
+      ],
+      "writer_queue_overflow_drops": 0,
+      "zmq_or_network_silent_drops": 0
+    },
+    {
+      "achieved_fps_mean": 29999.721666666668,
+      "channels": 256,
+      "client_profile": "python_tuned",
+      "drop_rate_pct": 0.0,
+      "emitted_frames": 1800000,
+      "hdf5_persisted_frames": 1800000,
+      "max_us_max": 116159.727,
+      "p50_us_mean": 52694.46599999999,
+      "p95_us_mean": 80504.59299999995,
+      "p999_us_mean": 105911.61282366676,
+      "p99_us_boot_ci": [
+        91900.28453,
+        96318.14783000002
+      ],
+      "p99_us_mean": 93673.14420666668,
+      "runs": 3,
+      "scenario": "S2",
+      "total_lost_frames": 0,
+      "unclosed_tail_drops": 0,
+      "unexplained_frames_sum": 0,
+      "wilson_95_ci_pct": [
+        0.0,
+        0.00021341392347145208
+      ],
+      "writer_queue_overflow_drops": 0,
+      "zmq_or_network_silent_drops": 0
+    },
+    {
+      "achieved_fps_mean": 29999.7,
+      "channels": 512,
+      "client_profile": "python_tuned",
+      "drop_rate_pct": 14.742277777777778,
+      "emitted_frames": 1800000,
+      "hdf5_persisted_frames": 1534639,
+      "max_us_max": 1951227.844,
+      "p50_us_mean": 1328688.9346666667,
+      "p95_us_mean": 1771251.3798333332,
+      "p999_us_mean": 1829398.2964033335,
+      "p99_us_boot_ci": [
+        1614560.7135100001,
+        1933432.5326399999
+      ],
+      "p99_us_mean": 1810951.27953,
+      "runs": 3,
+      "scenario": "S2",
+      "total_lost_frames": 265361,
+      "unclosed_tail_drops": 0,
+      "unexplained_frames_sum": 0,
+      "wilson_95_ci_pct": [
+        14.690561224304666,
+        14.794144821027539
+      ],
+      "writer_queue_overflow_drops": 265361,
+      "zmq_or_network_silent_drops": 0
+    },
+    {
+      "achieved_fps_mean": 29999.536666666667,
+      "channels": 32,
+      "client_profile": "c99_sink",
+      "drop_rate_pct": 0.0,
+      "emitted_frames": 1800000,
+      "hdf5_persisted_frames": 1800000,
+      "max_us_max": 608614.924,
+      "p50_us_mean": 6632.408666666666,
+      "p95_us_mean": 8295.743666666667,
+      "p999_us_mean": 594984.449,
+      "p99_us_boot_ci": [
+        415979.365,
+        421408.111
+      ],
+      "p99_us_mean": 419282.30900000007,
+      "runs": 3,
+      "scenario": "S3",
+      "total_lost_frames": 0,
+      "unclosed_tail_drops": 0,
+      "unexplained_frames_sum": 0,
+      "wilson_95_ci_pct": [
+        0.0,
+        0.00021341392347145208
+      ],
+      "writer_queue_overflow_drops": 0,
+      "zmq_or_network_silent_drops": 0
+    },
+    {
+      "achieved_fps_mean": 29999.481333333333,
+      "channels": 128,
+      "client_profile": "c99_sink",
+      "drop_rate_pct": 0.0,
+      "emitted_frames": 1800000,
+      "hdf5_persisted_frames": 1800000,
+      "max_us_max": 608728.549,
+      "p50_us_mean": 6744.097999999999,
+      "p95_us_mean": 8355.426666666666,
+      "p999_us_mean": 595135.8636666667,
+      "p99_us_boot_ci": [
+        418021.494,
+        421830.888
+      ],
+      "p99_us_mean": 419651.82300000003,
+      "runs": 3,
+      "scenario": "S3",
+      "total_lost_frames": 0,
+      "unclosed_tail_drops": 0,
+      "unexplained_frames_sum": 0,
+      "wilson_95_ci_pct": [
+        0.0,
+        0.00021341392347145208
+      ],
+      "writer_queue_overflow_drops": 0,
+      "zmq_or_network_silent_drops": 0
+    },
+    {
+      "achieved_fps_mean": 29999.452999999998,
+      "channels": 256,
+      "client_profile": "c99_sink",
+      "drop_rate_pct": 0.0,
+      "emitted_frames": 1800000,
+      "hdf5_persisted_frames": 1800000,
+      "max_us_max": 607758.424,
+      "p50_us_mean": 6677.315,
+      "p95_us_mean": 8595.956333333334,
+      "p999_us_mean": 594480.2093333333,
+      "p99_us_boot_ci": [
+        420826.426,
+        424130.207
+      ],
+      "p99_us_mean": 422568.9463333333,
+      "runs": 3,
+      "scenario": "S3",
+      "total_lost_frames": 0,
+      "unclosed_tail_drops": 0,
+      "unexplained_frames_sum": 0,
+      "wilson_95_ci_pct": [
+        0.0,
+        0.00021341392347145208
+      ],
+      "writer_queue_overflow_drops": 0,
+      "zmq_or_network_silent_drops": 0
+    },
+    {
+      "achieved_fps_mean": 29999.29333333333,
+      "channels": 512,
+      "client_profile": "c99_sink",
+      "drop_rate_pct": 0.0,
+      "emitted_frames": 1800000,
+      "hdf5_persisted_frames": 1800000,
+      "max_us_max": 610065.459,
+      "p50_us_mean": 6648.788333333334,
+      "p95_us_mean": 8475.768666666667,
+      "p999_us_mean": 598163.9013333333,
+      "p99_us_boot_ci": [
+        430989.29,
+        437504.264
+      ],
+      "p99_us_mean": 434215.1503333333,
+      "runs": 3,
+      "scenario": "S3",
+      "total_lost_frames": 0,
+      "unclosed_tail_drops": 0,
+      "unexplained_frames_sum": 0,
+      "wilson_95_ci_pct": [
+        0.0,
+        0.00021341392347145208
+      ],
+      "writer_queue_overflow_drops": 0,
+      "zmq_or_network_silent_drops": 0
+    },
+    {
+      "achieved_fps_mean": 29999.834666666666,
+      "channels": 32,
+      "client_profile": "python_stock",
+      "drop_rate_pct": 0.0,
+      "emitted_frames": 1800000,
+      "hdf5_persisted_frames": 1800000,
+      "max_us_max": 609472.698,
+      "p50_us_mean": 6251.582666666666,
+      "p95_us_mean": 8971.119416666661,
+      "p999_us_mean": 594577.720311015,
+      "p99_us_boot_ci": [
+        448751.3247800093,
+        453712.6653100091
+      ],
+      "p99_us_mean": 451466.1842966758,
+      "runs": 3,
+      "scenario": "S3",
+      "total_lost_frames": 0,
+      "unclosed_tail_drops": 0,
+      "unexplained_frames_sum": 0,
+      "wilson_95_ci_pct": [
+        0.0,
+        0.00021341392347145208
+      ],
+      "writer_queue_overflow_drops": 0,
+      "zmq_or_network_silent_drops": 0
+    },
+    {
+      "achieved_fps_mean": 29999.821666666667,
+      "channels": 128,
+      "client_profile": "python_stock",
+      "drop_rate_pct": 0.0,
+      "emitted_frames": 1800000,
+      "hdf5_persisted_frames": 1800000,
+      "max_us_max": 607173.348,
+      "p50_us_mean": 6982.776999999999,
+      "p95_us_mean": 21624.601433333326,
+      "p999_us_mean": 597753.2333366667,
+      "p99_us_boot_ci": [
+        497935.62152,
+        505077.27773
+      ],
+      "p99_us_mean": 500626.57127333333,
+      "runs": 3,
+      "scenario": "S3",
+      "total_lost_frames": 0,
+      "unclosed_tail_drops": 0,
+      "unexplained_frames_sum": 0,
+      "wilson_95_ci_pct": [
+        0.0,
+        0.00021341392347145208
+      ],
+      "writer_queue_overflow_drops": 0,
+      "zmq_or_network_silent_drops": 0
+    },
+    {
+      "achieved_fps_mean": 29999.79133333333,
+      "channels": 256,
+      "client_profile": "python_stock",
+      "drop_rate_pct": 28.060277777777777,
+      "emitted_frames": 1800000,
+      "hdf5_persisted_frames": 1294915,
+      "max_us_max": 676295.748,
+      "p50_us_mean": 24085.76166666667,
+      "p95_us_mean": 121339.33359999594,
+      "p999_us_mean": 625408.4547686932,
+      "p99_us_boot_ci": [
+        447387.3919400088,
+        584864.72041
+      ],
+      "p99_us_mean": 536129.7472866696,
+      "runs": 3,
+      "scenario": "S3",
+      "total_lost_frames": 505085,
+      "unclosed_tail_drops": 0,
+      "unexplained_frames_sum": 0,
+      "wilson_95_ci_pct": [
+        27.994688639425032,
+        28.125960560974512
+      ],
+      "writer_queue_overflow_drops": 505085,
+      "zmq_or_network_silent_drops": 0
+    },
+    {
+      "achieved_fps_mean": 29999.667666666664,
+      "channels": 512,
+      "client_profile": "python_stock",
+      "drop_rate_pct": 60.2915,
+      "emitted_frames": 1800000,
+      "hdf5_persisted_frames": 714753,
+      "max_us_max": 884845.802,
+      "p50_us_mean": 26099.572166666665,
+      "p95_us_mean": 167969.17905,
+      "p999_us_mean": 689666.4510460143,
+      "p99_us_boot_ci": [
+        243800.38329000006,
+        507670.07875000004
+      ],
+      "p99_us_mean": 405373.5913366668,
+      "runs": 3,
+      "scenario": "S3",
+      "total_lost_frames": 1085247,
+      "unclosed_tail_drops": 0,
+      "unexplained_frames_sum": 0,
+      "wilson_95_ci_pct": [
+        60.21999859001017,
+        60.362957483001956
+      ],
+      "writer_queue_overflow_drops": 1085247,
+      "zmq_or_network_silent_drops": 0
+    },
+    {
+      "achieved_fps_mean": 29999.711,
+      "channels": 32,
+      "client_profile": "python_tuned",
+      "drop_rate_pct": 0.0,
+      "emitted_frames": 1800000,
+      "hdf5_persisted_frames": 1800000,
+      "max_us_max": 817366.341,
+      "p50_us_mean": 6608.428833333334,
+      "p95_us_mean": 59037.645966666634,
+      "p999_us_mean": 598072.2467463575,
+      "p99_us_boot_ci": [
+        448414.94670000003,
+        488667.2301100082
+      ],
+      "p99_us_mean": 463075.6611166694,
+      "runs": 3,
+      "scenario": "S3",
+      "total_lost_frames": 0,
+      "unclosed_tail_drops": 0,
+      "unexplained_frames_sum": 0,
+      "wilson_95_ci_pct": [
+        0.0,
+        0.00021341392347145208
+      ],
+      "writer_queue_overflow_drops": 0,
+      "zmq_or_network_silent_drops": 0
+    },
+    {
+      "achieved_fps_mean": 29999.717999999997,
+      "channels": 128,
+      "client_profile": "python_tuned",
+      "drop_rate_pct": 0.0,
+      "emitted_frames": 1800000,
+      "hdf5_persisted_frames": 1800000,
+      "max_us_max": 608786.434,
+      "p50_us_mean": 7471.8805,
+      "p95_us_mean": 44840.88454999992,
+      "p999_us_mean": 599098.4526780144,
+      "p99_us_boot_ci": [
+        486097.05541999993,
+        494761.4730600003
+      ],
+      "p99_us_mean": 491042.24711666675,
+      "runs": 3,
+      "scenario": "S3",
+      "total_lost_frames": 0,
+      "unclosed_tail_drops": 0,
+      "unexplained_frames_sum": 0,
+      "wilson_95_ci_pct": [
+        0.0,
+        0.00021341392347145208
+      ],
+      "writer_queue_overflow_drops": 0,
+      "zmq_or_network_silent_drops": 0
+    },
+    {
+      "achieved_fps_mean": 29999.749,
+      "channels": 256,
+      "client_profile": "python_tuned",
+      "drop_rate_pct": 0.0,
+      "emitted_frames": 1800000,
+      "hdf5_persisted_frames": 1800000,
+      "max_us_max": 607780.404,
+      "p50_us_mean": 15027.997000000001,
+      "p95_us_mean": 293292.9049333332,
+      "p999_us_mean": 595806.1203323443,
+      "p99_us_boot_ci": [
+        528859.07428,
+        532419.96975
+      ],
+      "p99_us_mean": 530188.2728200001,
+      "runs": 3,
+      "scenario": "S3",
+      "total_lost_frames": 0,
+      "unclosed_tail_drops": 0,
+      "unexplained_frames_sum": 0,
+      "wilson_95_ci_pct": [
+        0.0,
+        0.00021341392347145208
+      ],
+      "writer_queue_overflow_drops": 0,
+      "zmq_or_network_silent_drops": 0
+    },
+    {
+      "achieved_fps_mean": 29999.683999999997,
+      "channels": 512,
+      "client_profile": "python_tuned",
+      "drop_rate_pct": 19.233555555555554,
+      "emitted_frames": 1800000,
+      "hdf5_persisted_frames": 1453796,
+      "max_us_max": 1519699.148,
+      "p50_us_mean": 633500.2521666667,
+      "p95_us_mean": 1075720.2586333333,
+      "p999_us_mean": 1152143.4660223334,
+      "p99_us_boot_ci": [
+        918754.09076,
+        1468114.5320300001
+      ],
+      "p99_us_mean": 1121013.5205533335,
+      "runs": 3,
+      "scenario": "S3",
+      "total_lost_frames": 346204,
+      "unclosed_tail_drops": 0,
+      "unexplained_frames_sum": 0,
+      "wilson_95_ci_pct": [
+        19.17604316870715,
+        19.29119926215637
+      ],
+      "writer_queue_overflow_drops": 346204,
+      "zmq_or_network_silent_drops": 0
+    }
+  ],
+  "total_cells": 152,
+  "udp_s4_notes": {
+    "s4_avg_delay_ms": 7.0,
+    "s4_backend_note": "Under impair_proxy fallback (kernel sch_netem absent), S4 averaged udp_delay_scifi_ms (2.0 ms) and udp_delay_host_ms (12.0 ms) into a symmetric 7.0 ms delay each way on TimeSyncPacket (explaining near-zero |Offset|), while :6470 discovery beacons bypassed the proxy directly over veth.",
+    "s4_backends": [
+      "impair_proxy"
+    ],
+    "s4_delay_host_ms": 12.0,
+    "s4_delay_scifi_ms": 2.0,
+    "s4_proxy_symmetric_delay": true
+  },
+  "udp_s4_summary": [
+    {
+      "discover_latency_ms_mean": 366.695,
+      "discover_ok_count": 2,
+      "exchanges_completed_mean": 13.0,
+      "offset_abs_us_mean": 32.768,
+      "root_dispersion_us_mean": 7415.0265,
+      "runs": 2,
+      "udp_loss_pct": 0.0
+    },
+    {
+      "discover_latency_ms_mean": 341.181,
+      "discover_ok_count": 2,
+      "exchanges_completed_mean": 11.5,
+      "offset_abs_us_mean": 21.2645,
+      "root_dispersion_us_mean": 7420.0075,
+      "runs": 2,
+      "udp_loss_pct": 1.0
+    },
+    {
+      "discover_latency_ms_mean": 346.534,
+      "discover_ok_count": 2,
+      "exchanges_completed_mean": 10.5,
+      "offset_abs_us_mean": 30.4335,
+      "root_dispersion_us_mean": 7444.15,
+      "runs": 2,
+      "udp_loss_pct": 5.0
+    },
+    {
+      "discover_latency_ms_mean": 384.2405,
+      "discover_ok_count": 2,
+      "exchanges_completed_mean": 9.0,
+      "offset_abs_us_mean": 4.876,
+      "root_dispersion_us_mean": 7423.34,
+      "runs": 2,
+      "udp_loss_pct": 10.0
+    }
+  ],
+  "unexplained_frames_total": 0
+}
